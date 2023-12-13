@@ -6,4 +6,5 @@
 
 ## No total max limit for one item added to Cart
 Max value for one good naming can be added multiple times
+
 ![image](https://github.com/stiv2512/atidstoreproject/assets/146644309/2181203b-fddf-4145-b705-6078d0e7d9e6)
