@@ -55,5 +55,5 @@ https://github.com/stiv2512/atidstoreproject/wiki/Mindmap
 1. Mobile tests 
 
 * **Web app additional defects:**
-1. Doesn’t have any ‘Help’ and ‘Privacy Policy’ pages
+1. Doesn’t have any ‘Help’ and ‘Privacy Policy’ pages, filters for 'Out of stock' and 'Sale!' labels for good pages
 1. Maxlength for 'Search' field in 'Header' is not set in HTML code
