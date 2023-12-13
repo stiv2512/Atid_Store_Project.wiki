@@ -27,11 +27,27 @@ https://github.com/stiv2512/atidstoreproject/wiki/Mindmap
 1. Security testing. Constant work with colossal amount of sensitive info like credit cards. Customers can pardon seemingly anything but definitely not vulnerability. Once trust is lost, it’s practically impossible to regain it.
 
 * **Checklist:**
-1. GUI Group - colour palette, font settings, compare elements placement with mockup, inspect all icons, favicon, illustartions, navigate cursor on and click each button and link, tickbox, dropdown lists, radio buttons, sliders, insert values from keyboard and files in input fields, check workability of 'Enter' and hotkeys
+1. GUI Group - colour palette, font settings, compare elements placement with mockup, inspect all icons, favicon, illustartions, navigate cursor on and click each button and link, tickbox, dropdown lists, radio buttons, sliders, 
+* prices on a website and in req-s, insert values from keyboard and files in input fields, check workability of 'Enter' and hotkeys
 1. Localization + text proof-reading; languages with different writing directions
-1. Module Group (changes within 1 page on client side): perform 'search' function / use filters on a 'Store' page and examine results; manage goods item and namings number within the cart; 
+1. Module Group (changes within 1 page on client side): perform 'search' function / use filters on a 'Store' page and examine results; manage goods item and namings number within the cart
 * Equivalence partitioning and boundary value analysis for text fields like 'Search' and in fill-in forms like 'Billing details'
-1. Integration - navigation; overall search withing the app; operation with Accessibility tools; 
+1. Integration - navigation; overall search withing the app; add max number of good namings to cart (use Postman), observe configs of 'Cart' and 'Checkout' pages, operation with Accessibility tools
+1. System - sanity, Golden Flow, E2E with changing filter parametres in search, cart management, fill in different field in 'Billing details' and change shipping method on a 'Checkout' page
+1. Negative testing is relevant at all functional levels, its ideas have been used in the project and included in test cases
+1. Compatibility
+1. Authorization checks (theoretical since this module is not functional in ATID Store)
+1. Perfomance/load testing (+scalability, failover + recovery)
+1. Internet network testing, speed testing, throttling
+1. Mobile testing (for web app, not mobile app)
 
-prices on a website and in req-s
-work with Postman
+*** Test cases for the automation:**
+1. Regression testing, most frequently used tests
+1. API testing (Postman, easy autotests due to integrated snippets. For example, speed tests – response time is less than x ms). ‘Adding to cart’ function check, any GET requests and JSONs for goods in responses check. Module tests for POST requests where boundary values are checked for input fields, localization testing
+1. Some GUI parts with specialized soft
+1. Test cases with white-box techniques (security tests, cart counter logic)
+1. Use Testim.ai for ‘click’ E2E tests, inner/outer navigation.
+1. Crossplatform tests (f. i., in 'Devtools')
+1. Performance/load tests
+1. Internet connection, throttling, failover/recovery stress tests
+1. Mobile tests 
