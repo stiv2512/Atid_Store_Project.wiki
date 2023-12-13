@@ -4,7 +4,7 @@
 https://github.com/stiv2512/atidstoreproject/wiki/Mindmap
 
 * **Priority functions that are covered while operation with an app:**
-1. Authorization (not operation 'cause web app is a simulator)
+1. Authorization (not operating 'cause web app is a simulator)
 1. Choose and buy goods
 1. Read/write reviews
 1. Goods management in cart 
@@ -19,16 +19,16 @@ https://github.com/stiv2512/atidstoreproject/wiki/Mindmap
 1. Wide options range for precise goods choice
 1. ‘Sale!’ strategy and work with coupons  
 
-* **Most crucial test types applied for the product:**
+* **Most crucial test types applied on a product:**
 1. Functional testing on integration and system levels
 1. Compatibility testing (the more technically adjusted online store is, the higher potential number of customers will be)
-1. Security testing. Constant work with colossal amount of sensitive info like credit cards. Customers can pardon seemingly anything but definitely not vulnerability. Once trust is lost, it’s practically impossible to regain it.
+1. Security testing because of constant work with colossal amount of sensitive info like credit cards. Customers can pardon seemingly anything but definitely not vulnerability. Once trust is lost, it’s practically impossible to regain it.
 
 * **Brief checklist:**
-1. GUI Group - colour palette, font settings, compare elements placement with mockup, inspect all icons, favicon, illustartions, navigate cursor on and click each button and link, tickbox, dropdown lists, radio buttons, sliders. Prices on a website and in req-s, insert values from keyboard and files in input fields, check workability of 'Enter' and hotkeys
+1. GUI Group - colour palette, font settings, compare elements placement with mockup, inspect all icons, favicon, illustartions, navigate cursor on and click each button and link, tickbox, dropdown lists, radio buttons, sliders. Compare prices on a website and in req-s, insert values from keyboard and files in input fields, check workability of 'Enter' and hotkeys
 1. Localization + text proof-reading; languages with different writing directions
 1. Module Group (changes within 1 page on client side): perform 'search' function / use filters on a 'Store' page and examine results; manage goods item and namings number within the cart. Equivalence partitioning and boundary value analysis for text fields like 'Search' and in fill-in forms like 'Billing details'
-1. Integration - navigation; overall search withing the app; add max number of good namings to cart (use Postman), observe configs of 'Cart' and 'Checkout' pages, operation with Accessibility tools
+1. Integration - navigation; overall search withing the app; add max number of good namings to cart (use Postman), observe configs of 'Cart' and 'Checkout' pages, operations with Accessibility tools
 1. System - sanity, Golden Flow, E2E with changing filter parametres in search, cart management, fill in different field in 'Billing details' and change shipping method on a 'Checkout' page
 1. Negative testing is relevant at all functional levels, its ideas have been used in the project and included in test cases
 1. Compatibility
@@ -37,9 +37,14 @@ https://github.com/stiv2512/atidstoreproject/wiki/Mindmap
 1. Internet network testing, speed testing, throttling
 1. Mobile testing (for web app, not mobile app)
 
-* **Test case example:**
-1. https://github.com/stiv2512/atidstoreproject/wiki/Test-case-example:-Regression
+* **Full checklist:**
+https://github.com/stiv2512/Atid_Store_Project/wiki/Full-Checklist-(video)
 
+* **Test case examples:**
+https://github.com/stiv2512/atidstoreproject/wiki/Test-case-example:-Regression
+
+* **Bug report examples:**
+https://github.com/stiv2512/Atid_Store_Project/wiki/Bug-report-examples
 
 * **Test cases for the automation:**
 1. Regression testing, most frequently used tests
