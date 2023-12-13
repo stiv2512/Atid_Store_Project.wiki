@@ -34,3 +34,4 @@ https://github.com/stiv2512/atidstoreproject/wiki/Mindmap
 1. Integration - navigation; overall search withing the app; operation with Accessibility tools; 
 
 prices on a website and in req-s
+work with Postman
