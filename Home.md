@@ -1,7 +1,5 @@
 ## ATID Store Project, QA Course
 
-https://atid.store/
-
 * **Decomposition of ATID Store with element functions is depicted on a mindmap:**
 https://github.com/stiv2512/atidstoreproject/wiki/Mindmap
 
