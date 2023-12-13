@@ -41,7 +41,7 @@ https://github.com/stiv2512/atidstoreproject/wiki/Mindmap
 1. Internet network testing, speed testing, throttling
 1. Mobile testing (for web app, not mobile app)
 
-*** Test cases for the automation:**
+* **Test cases for the automation:**
 1. Regression testing, most frequently used tests
 1. API testing (Postman, easy autotests due to integrated snippets. For example, speed tests – response time is less than x ms). ‘Adding to cart’ function check, any GET requests and JSONs for goods in responses check. Module tests for POST requests where boundary values are checked for input fields, localization testing
 1. Some GUI parts with specialized soft
@@ -51,3 +51,7 @@ https://github.com/stiv2512/atidstoreproject/wiki/Mindmap
 1. Performance/load tests
 1. Internet connection, throttling, failover/recovery stress tests
 1. Mobile tests 
+
+* **Web app additional defects:**
+1. Doesn’t have any ‘Help’ and ‘Privacy Policy’ pages
+1. Maxlength for 'Search' field in 'Header' is not set in HTML code
